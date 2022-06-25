@@ -10,6 +10,8 @@ Welcome to the FrontEnd wiki!
 
 * 수정 . message : 구조변경 등의 간단한 수정
 
+* setting . message : 라이브러리 등 세팅
+
 * fix . message : 에러 수정
 
 * update_HTML . message : 전반적인 build up
