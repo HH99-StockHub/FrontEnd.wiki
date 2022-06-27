@@ -36,7 +36,7 @@ Welcome to the FrontEnd wiki!
 
 ### Components
 * import 순서 : 패키지 >  컴포넌트 > 커스텀 훅, CSS 컴포넌트 > 모듈(action creator) > CSS
-* (dispatch, useParam, useNavigate 등 한 번만 선언하는 것) > useSelector > useState > useRef > useEffect 최 상단에 작성
+* (dispatch, useParam, useNavigate 등 한 번만 선언하는 것) > useSelector > useState > useRef > useEffect 순으로 작성 
 * stlyed-components는 최 하단에 작성
 
 ### CSS
