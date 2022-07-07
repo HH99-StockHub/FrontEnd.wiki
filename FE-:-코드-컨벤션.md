@@ -51,6 +51,6 @@ Welcome to the FrontEnd wiki!
 * custom : 커스텀 훅 작성
 * elem : 가장 작은 단위에 컴포넌트 (버튼, input ...)
 * image : 이미지 파일 
-
+* data : 하드 코딩으로 저장하기로 한 데이터
 ### 라이브러리 설치
 * yarn 통일
